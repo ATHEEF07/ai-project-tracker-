@@ -1,4 +1,5 @@
 /*
+-- Database schema & sample data verified by Sherina21
 ===============================================================================
   PUSL2019 Information Management & Retrieval — Coursework C1
   Project : AI Project Tracker — AI Freelancing and Project Monitoring System
