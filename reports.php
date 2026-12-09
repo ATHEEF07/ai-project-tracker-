@@ -1,4 +1,5 @@
 <?php
+//Feature reviewed and tested by hasini-meth
 require_once __DIR__ . '/includes/auth.php';
 
 $pdo = getDbConnection();
