@@ -1,4 +1,5 @@
 <?php
+// Feature reviewed and tested by Yenuka591
 require_once __DIR__ . '/includes/auth.php';
 
 $pdo = getDbConnection();
